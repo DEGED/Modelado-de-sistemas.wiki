@@ -12,7 +12,11 @@ Un sistema es un conjunto de partes o elementos que organizados entre si logran 
 
 ![pizzaGit](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/PizzaGit.png)
 
-## Herramientas.
+Además de esta representación de diagrama tambien podemos verlo mediante tablas.
+
+![tablaPizzaGit](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/tablasPizzeriaGit.png)
+
+
 
 ## Objetivos de la wiki.
 Los objetivos de esta wiki son primero que nada brindar al lector un panorama de lo que es un sistema de información y su importancia en la actualidad, en base a esto reconocerá los datos que son relevantes para ser almacenados y como representarlos mediante la notación de Cheng (MER) y pata de gallina. Aprenderá la semántica básica de estas notaciones, así como también sus elementos y estándares. 
