@@ -1,5 +1,9 @@
 ## Elementos sintácticos
 ## Estandares de nombrado
-### Entidades
+### Dominios
+### Tablas
 ### Relaciones
-### atributos
+### Llaves primarias
+### LLaves foréneas
+### Campos
+### Restricciones
