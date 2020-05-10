@@ -17,6 +17,14 @@ Un sistema es un conjunto de partes o elementos que organizados entre si logran 
 
 ## Objetivos de la wiki.
 
+## Elementos de un modelo conceptual
+### Entidades
 
+### Atributos
+
+### Relaciones
+#### Roles
+#### Participación de una entidad en la relación
+#### Cardinalidad de una entidad en la relación 
 
 
