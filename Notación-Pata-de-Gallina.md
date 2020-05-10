@@ -1,4 +1,4 @@
-# Elementos sintácticos
+## Elementos sintácticos
 ## Estandares de nombrado
 ### Entidades
 ### Relaciones
