@@ -11,7 +11,7 @@ Por ello se está aprovechando la evolución de la tecnología y ahora se almace
 
 Un sistema es un conjunto de partes o elementos que organizados entre si logran un objetivo, los sistemas reciben entradas (información, energía, materia etc.) las cuales pasan por procesos que las transforman en salidas. Así es como funcionan las organizaciones y empresas de todo el mundo, ejemplo. Una pizzería vende pizzas de diferentes estilos, tiene empleados, recibe ordenes de domicilio. Si se quiere modelar su información se debe tener en cuenta de que la pizzería tiene diferentes datos como la ubicación, métodos de contacto, y encargado; en ella se hacen pizzas de diferentes estilos como hawaiana, pepperoni, y jamón. Aquí trabajan empleados que tienen nombre, edad, C.C., numero de teléfono, tiene ordenes las cuales almacenan la dirección a donde se debe llevar el pedido, el contenido del domicilio(pizzas), el costo, la fecha de orden, etc. Ahora el sistema esta detallado con toda la información necesaria podemos utilizar la notación MER para visualizarla mejor. 
 
-![pizza](https://drive.google.com/open?id=17OhZ4-hRtsakrQnnX4jVHaQbWLpLjmsj)
+![pizzaGit](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/PizzaGit.png)
 
 ## Herramientas.
 
