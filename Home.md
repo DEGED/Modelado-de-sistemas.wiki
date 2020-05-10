@@ -16,6 +16,7 @@ Un sistema es un conjunto de partes o elementos que organizados entre si logran 
 ## Herramientas.
 
 ## Objetivos de la wiki.
-
+Los objetivos de esta wiki son primero que nada brindar al lector un panorama de lo que es un sistema de información y su importancia en la actualidad, en base a esto reconocerá los datos que son relevantes para ser almacenados y como representarlos mediante la notación de Cheng (MER) y pata de gallina. Aprenderá la semántica básica de estas notaciones, así como también sus elementos y estándares. 
+Después de aprender a representar sistemas mediante la notación MER y pata de gallina, el lector tendrá conocimiento sobre el lenguaje SQL que está destinado a desarrollar bases de datos. Se expondrá la sintaxis que implica para definir la estructura de una base de datos y sus respectivas restricciones. 
 
 
