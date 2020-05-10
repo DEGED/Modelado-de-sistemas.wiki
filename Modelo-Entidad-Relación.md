@@ -1,4 +1,2 @@
 # Notación MER
-asd
-##Elementos sintácticos
-asd
+## Elementos sintácticos
