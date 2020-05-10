@@ -1,8 +1,7 @@
 ![Icesi](https://internacional.usil.edu.pe/sites/default/files/alianzas/colombia-icesi_0.jpg)
 # Bienvenido a la Wiki de modelado de sistemas de informacion.
 1. [Introducción.](https://github.com/DEGED/Modelado-de-sistemas/wiki#bienvenido-a-la-wiki-de-modelado-de-sistemas-de-informacion)
-2. [Herramientas.](https://github.com/DEGED/Modelado-de-sistemas/wiki#herramientas)
-3. [Objetivos de la wiki.](https://github.com/DEGED/Modelado-de-sistemas/wiki#objetivos-de-la-wiki)
+2. [Objetivos de la wiki.](https://github.com/DEGED/Modelado-de-sistemas/wiki#objetivos-de-la-wiki)
 
 ## Introducción.
 En esta nueva generación de tecnología la cantidad de información crece de manera exponencial y sin precedentes. Tener tanta información almacenada sin un orden solo provoca ineficiencia de búsqueda y en el peor podría llegar a ser imposible acceder a ella. Por eso desde tiempos anteriores a las computadoras las organizaciones y empresas debían plasmar su información en papel y almacenarla en archivadores, pero esto llevaba el inconveniente de que algunas empresas tiene un recorrido histórico tan grande que se necesitaban almacenes enormes para esto. Si estas leyendo esto te puedes preguntar ¿Para qué almacenar tanta información? la respuesta es simple, la información te permite tener un registro de como se mueve tu empresa y en base a eso identificar falencias en ella para mejorarla; estas mejoras pueden ser para aumentar la eficiencia y eficacia de los procesos; entender el comportamiento de la empresa para saber que tan adaptable es a nuevos proyectos; etc.
