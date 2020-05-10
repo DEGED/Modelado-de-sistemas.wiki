@@ -8,7 +8,7 @@ En esta nueva generación de tecnología la cantidad de información crece de ma
 
 Por ello se está aprovechando la evolución de la tecnología y ahora se almacena en un dispositivo de centímetros lo que antes era almacenado en enormes bodegas, pero esto como antes también debe tener un orden para que sea eficiente mas no un conglomerado de información sin sentido. Para esta acción se modelan los sistemas de información.
 
-Un sistema es un conjunto de partes o elementos que organizados entre si logran un objetivo, los sistemas reciben entradas (información, energía, materia etc.) las cuales pasan por procesos que las transforman en salidas. Así es como funcionan las organizaciones y empresas de todo el mundo, ejemplo. Una pizzería vende pizzas de diferentes estilos, tiene empleados, recibe ordenes de domicilio. Si se quiere modelar su información se debe tener en cuenta de que la pizzería tiene diferentes datos como la ubicación, métodos de contacto, y encargado; en ella se hacen pizzas de diferentes estilos como hawaiana, pepperoni, y jamón. Aquí trabajan empleados que tienen nombre, edad, C.C., numero de teléfono, tiene ordenes las cuales almacenan la dirección a donde se debe llevar el pedido, el contenido del domicilio(pizzas), el costo, la fecha de orden, etc. Ahora el sistema esta detallado con toda la información necesaria podemos utilizar la notación MER para visualizarla mejor. 
+Un sistema es un conjunto de partes o elementos que organizados entre si logran un objetivo, los sistemas reciben entradas (información, energía, materia etc.) las cuales pasan por procesos que las transforman en salidas. Así es como funcionan las organizaciones y empresas de todo el mundo, ejemplo. Una pizzería vende pizzas de diferentes estilos, tiene empleados, recibe ordenes de domicilio. Si se quiere modelar su información se debe tener en cuenta de que la pizzería tiene diferentes datos como la ubicación, métodos de contacto, y encargado; en ella se hacen pizzas de diferentes estilos como hawaiana, pepperoni, y jamón. Aquí trabajan empleados que tienen nombre, edad, C.C., numero de teléfono, tiene ordenes las cuales almacenan la dirección a donde se debe llevar el pedido, el contenido del domicilio(pizzas), el costo, la fecha de orden, etc. Ahora el sistema esta detallado con toda la información necesaria podemos utilizar la notación [MER](https://es.wikipedia.org/wiki/Modelo_entidad-relaci%C3%B3n) para visualizarla mejor. 
 
 ![pizzaGit](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/PizzaGit.png)
 
@@ -16,7 +16,7 @@ Además de esta representación de diagrama tambien podemos verlo mediante tabla
 
 ![tablaPizzaGit](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/tablasPizzeriaGit.png)
 
-
+Mas adelante tomaremos este ejemplo para representar el uso del lenguaje [SQL](https://es.wikipedia.org/wiki/SQL).
 
 ## Objetivos de la wiki.
 Los objetivos de esta wiki son primero que nada brindar al lector un panorama de lo que es un sistema de información y su importancia en la actualidad, en base a esto reconocerá los datos que son relevantes para ser almacenados y como representarlos mediante la notación de Cheng (MER) y pata de gallina. Aprenderá la semántica básica de estas notaciones, así como también sus elementos y estándares. 
