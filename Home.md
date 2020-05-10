@@ -1,6 +1,6 @@
 ![Icesi](https://internacional.usil.edu.pe/sites/default/files/alianzas/colombia-icesi_0.jpg)
 # Bienvenido a la Wiki de modelado de sistemas de informacion.
-1. [Introducción.](https://github.com/DEGED/Modelado-de-sistemas/wiki/Home/_edit#introducci%C3%B3n)
+1. [Introducción.](https://github.com/DEGED/Modelado-de-sistemas/wiki#bienvenido-a-la-wiki-de-modelado-de-sistemas-de-informacion)
 2. [Herramientas.](https://github.com/DEGED/Modelado-de-sistemas/wiki/Home/_edit#herramientas)
 3. [Objetivos de la wiki.](https://github.com/DEGED/Modelado-de-sistemas/wiki/Home/_edit#objetivos-de-la-wiki)
 
