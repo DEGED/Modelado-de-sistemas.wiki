@@ -3,7 +3,9 @@ Esta notación permite representar un sistema de información desde el mundo rea
 
 ## Elementos sintácticos
 -Entidades: Representan un objeto o ser viviente mediante un sustantivo, tiene características que lo diferencian de las demás entidades. Se representan mediante un cuadrado con su respectivo nombre en el centro.
-![EntidadPizzeria]()
+![EntidadPizzeria](https://github.com/DEGED/Modelado-de-sistemas/blob/master/EntidadPizzeria)
+-Atributos
+
 ### Entidades
 ### Relaciones
 ### atributos
