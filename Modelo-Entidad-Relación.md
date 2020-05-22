@@ -44,6 +44,9 @@ Las relaciones también presenta un grado que indican la cantidad mínima o máx
 
 ***
 
+#### Rol
+Un rol es una relación entre una entidad consigo misma, para el caso de empleados que trabajan en una pizzeria puede ser:
 
+![Rol](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/ejemploRol.png)
 
 
