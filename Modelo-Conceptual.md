@@ -9,4 +9,7 @@ Una relación tiene lugar entre dos entidades o con ella misma. Una relación pu
 Un rol se da en una relación de una entidad con ella misma, un ejemplo de rol se puede dar entre los empleados de una pizzeria en donde un empleado supervisa a otro empleado.
 ### Participación de una entidad en la relación
 ### Cardinalidad de una entidad en la relación 
-La cardinalidad en una relación puede ser 1 a 1 , 1 a N ó N a N. Para el caso de la pizzeria, podemos identificar facilmente que una pizzeria vende muchas pizzas, ese sería un ejemplo para la cardinalidad 1 a n. Una cardinalidad uno a uno podría darse si sólo un empleado supervisara a otro. Para ejemplificar la cardinalidad N a N modificaremos nuestro esquema un poco en este caso, para futuros ejemplos se considerará el planteado inicialmente, consideramos que existen muchas pizzerias y estas tienen muchos pedidos, sería un ejemplo para la cardinad N a N. 
+La cardinalidad en una relación puede ser 1 a 1 , 1 a N ó N a N. 
+* Para el caso de la pizzeria, podemos identificar facilmente que una pizzeria vende muchas pizzas, ese sería un ejemplo para la cardinalidad 1 a n.
+* Una cardinalidad uno a uno podría darse si sólo un empleado supervisara a otro. 
+* Para ejemplificar la cardinalidad N a N modificaremos nuestro esquema un poco en este caso, para futuros ejemplos se considerará el planteado inicialmente, consideramos que existen muchas pizzerias y estas tienen muchos pedidos, sería un ejemplo para la cardinad N a N. 
