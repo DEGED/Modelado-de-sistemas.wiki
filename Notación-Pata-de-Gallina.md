@@ -1,6 +1,7 @@
 ## Elementos sintácticos
 ### Notación
 * Entidad: 
+
 ![Entidad](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/entidad-PataGallina.png)
 * Cardinalidad:
 
