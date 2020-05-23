@@ -9,8 +9,8 @@ Una relación tiene lugar entre dos entidades o con ella misma. Una relación pu
 Un rol se da en una relación de una entidad con ella misma, un ejemplo de rol se puede dar entre los empleados de una pizzeria en donde un empleado supervisa a otro empleado.
 ### Participación de una entidad en la relación
 La participación de una entidad puede ser de dos tipos: 
-* Total:  Cuando  cada  entidad participa  en  al  menos  una relación del conjunto de relaciones.
-* Parcial:  Cuando  al  menos  una  entidad NO  participa en alguna relación del conjunto de relaciones. 
+* Obligatoria: Tambien conocida como total. Para nuestro ejemplo de la pizzeria, esta debe tener un empleado a cargo (Supervisor) la relación es obligatoria del lado de la pizzeria puesto que para crear una tabla de empleado debe existir primero una pizzeria.
+* Opcional: Tambien conocida como parcial. continuando con el razonamiento anterior, el empleado es opcional, puesto que se debe poder crear una tabla pizzeria sin que exista un empleado.
 ### Cardinalidad de una entidad en la relación 
 La cardinalidad en una relación puede ser 1 a 1 , 1 a N ó N a N. 
 * Para el caso de la pizzeria, podemos identificar facilmente que una pizzeria vende muchas pizzas, ese sería un ejemplo para la cardinalidad 1 a n.
