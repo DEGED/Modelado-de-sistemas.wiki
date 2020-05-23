@@ -14,6 +14,7 @@ Una tabla representa una relación ó una entidad con sus atributos.
 * Para las entidades: 
 ![Entidades](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/tabla2-PataGallina.png)
 * Para la relación entre estas:
+
 ![Relacion](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/tabla1-PataGallina.png)
 ### Relaciones
 ### Llaves primarias
