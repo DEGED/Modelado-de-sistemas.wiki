@@ -1,4 +1,6 @@
 ## Elementos sintácticos
+### Notación
+
 ## Estandares de nombrado
 ### Dominios
 ### Tablas
