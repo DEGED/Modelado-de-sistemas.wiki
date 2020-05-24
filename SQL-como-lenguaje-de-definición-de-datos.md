@@ -117,41 +117,62 @@ SQL tiene restricciones principales las cuales son:
 ## NOT NULL:
 Esta restricción nos permite prohibir que campos de las columnas contengan valores **NULL**, su gramatica es la siguiente:
 
-   CREATE TABLE nombreTabla
-   {
+      CREATE TABLE nombreTabla
+      {
           nombreColumna tipoDeValor NOT NULL;
-   }
+      }
 
 esta restriccion tambien se puede anular cuanto lo escribimos de la siguiente manera:
 
-   CREATE TABLE nombreTabla
-   {
+      CREATE TABLE nombreTabla
+      {
           nombreColumna tipoDeValor NULL; 
-   } 
+      } 
 
 ***
  
 ## UNIQUE.
 Esta restricción se aplica cuando los valores de una columna tiene que ser diferentes entre ellos, en otras palabras unicos, y que no sean **llaves primarias**. Su gramatica es la siguiente:
 
-   CREATE TABLE nombreTabla
-   {
+      CREATE TABLE nombreTabla
+      {
           nombreColumna tipoDeValor UNIQUE; 
-   }
+      }
 
 ## PRIMARY KEY.
 Las **llaves primarias** son los **identificadores unicos** de una tabla. Esta restricción lo que hace es combinar las restricciones **NOT NULL** y **UNIQUE**  de esta manera se asegura que la llave sea unica entre todas las demas en la columna y que esta no sea NULL. 
 
-   CREATE TABLE nombreTabla
-   {
+      CREATE TABLE nombreTabla
+      {
           nombreColumna tipoDeValor PRIMARY KEY; 
-   }
+      }
 
-## FOREGEIN KAY.
+## FOREGEIN KEY.
 las **llaves foraneas** son columnas identificadores que funcionan para hacer referencias a otras tablas, de esta manera se establecen las **relaciones** entre tablas.
 
+      CREATE TABLE Tabla1
+      {
+            primaryKey int NOT NULL, PRIMARY KEY(primaryKey) 
+      }
+      CREATE TABLE Tabla2{
+            FORGEIN KEY(primary key) REFERENCES Tabla1(primary key)      
+      }
 
+De esta manera se establecen las relaciones entre tablas.
 
+## CHECK.
+Es definida en una o varias columnas,para limitar el rango del valor insertado.Se da cuando se hace un **INSERT** **verificando** que el valor ingresado cumpla con la condición establecida y el tipo de variable al que se aplica esta restriccion debe ser numerico.
 
+      CREATE TABLE Tabla1{
+            num int CHECK ( num>0)
+      }
 
+## DEFAULT.
+Esta restriccion establece un valor **predeterminado** en caso de que no se llene una columna.
 
+      CREATE TABLE Tabla1
+      {
+            nombreColumna tipoDeValor NOT NULL DEFAULT valorPredeterminado; 
+      }
+
+# Ejemplo de SQL.
