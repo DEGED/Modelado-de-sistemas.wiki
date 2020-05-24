@@ -1,1 +1,3 @@
 # Ejemplo
+Una pizzería vende pizzas de diferentes estilos, tiene empleados, recibe ordenes de domicilio. Si se quiere modelar su información se debe tener en cuenta de que la pizzería tiene diferentes datos como la ubicación, métodos de contacto, y encargado; en ella se hacen pizzas de diferentes estilos como hawaiana, pepperoni, y jamón.Tiene ordenes las cuales almacenan la dirección a donde se debe llevar el pedido, el contenido del domicilio(pizzas), el costo, la fecha de orden, etc. Ahora el sistema esta detallado con toda la información necesaria podemos utilizar la notación MER para visualizarla mejor. Se utilizará datamodeler como lenguaje de modelado.
+
