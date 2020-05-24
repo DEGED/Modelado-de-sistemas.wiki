@@ -4,10 +4,14 @@ Una pizzería vende pizzas de diferentes estilos, tiene empleados, recibe ordene
 ![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/pizzeria-modeloConceptual.png)
 
 1. Como paso incial se recomienda iniciar con las entidades que no tengan llaves foraneas, en otras palabras no dependen de otras entidades, este es el caso de empleado, orden y pizza.
-* Cada atributo representará una columna en la tabla, la primer fila se reserva para el nombre de la tabla, la segunda fila para los atributos, y a partir de allí se escriben las entradas de las tablas. A continuación se muestan las tablas empleado, orden, pizza con algunas entradas.
+* Cada atributo representará una columna en la tabla, la primer fila se reserva para el nombre de la tabla, la segunda fila para los atributos, y a partir de allí se escriben las entradas de las tablas. A continuación se muestan las tablas orden y pizza con algunas entradas.
 
+![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/empleado-conceptualTablas.png)
 
-![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/pizzeria-modeloConceptual.png)
+![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/orden-conceptualTablas.png)
 
-![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/pizzeria-modeloConceptual.png)
+![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/pizza-conceptualTablas.png)
+
+2. A continuación se hacen las entidades que cotengan llaves foraneas, en este caso pizzeria unicamente.
+
 
