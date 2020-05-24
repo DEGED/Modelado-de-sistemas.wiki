@@ -17,6 +17,13 @@ Una tabla representa una relación ó una entidad con sus atributos.
 
 ![Relacion](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/tabla1-PataGallina.png)
 ### Relaciones
+Las caracteristicas de las relaciones son las siguientes: 
+* Cada relación en una base de datos tiene un nombre único.
+* Cada celda contiene un valor atómico. (Primera forma normal)
+* Los atributos tienen nombres únicos.
+* Los valores de los atributos pertenecen al mismo dominio.
+* No hay tuplas duplicadas.
+* El orden de las tuplas y el orden de los atributos no son de importancia.
 ### Llaves primarias
 Una llave primaria es una llave que sirve para identificar tuplas unicas en una relación. La llave primaria para el ejemplo anterior en pizzeria es el Nit: A123. 
 ### LLaves foráneas
