@@ -139,6 +139,8 @@ Esta restricción se aplica cuando los valores de una columna tiene que ser dife
           nombreColumna tipoDeValor UNIQUE; 
       }
 
+***
+
 ## PRIMARY KEY.
 Las **llaves primarias** son los **identificadores unicos** de una tabla. Esta restricción lo que hace es combinar las restricciones **NOT NULL** y **UNIQUE**  de esta manera se asegura que la llave sea unica entre todas las demas en la columna y que esta no sea NULL. 
 
@@ -146,6 +148,8 @@ Las **llaves primarias** son los **identificadores unicos** de una tabla. Esta r
       {
           nombreColumna tipoDeValor PRIMARY KEY; 
       }
+
+***
 
 ## FOREGEIN KEY.
 las **llaves foraneas** son columnas identificadores que funcionan para hacer referencias a otras tablas, de esta manera se establecen las **relaciones** entre tablas.
@@ -160,12 +164,16 @@ las **llaves foraneas** son columnas identificadores que funcionan para hacer re
 
 De esta manera se establecen las relaciones entre tablas.
 
+***
+
 ## CHECK.
 Es definida en una o varias columnas,para limitar el rango del valor insertado.Se da cuando se hace un **INSERT** **verificando** que el valor ingresado cumpla con la condición establecida y el tipo de variable al que se aplica esta restriccion debe ser numerico.
 
       CREATE TABLE Tabla1{
             num int CHECK ( num>0)
       }
+
+***
 
 ## DEFAULT.
 Esta restriccion establece un valor **predeterminado** en caso de que no se llene una columna.
@@ -174,5 +182,7 @@ Esta restriccion establece un valor **predeterminado** en caso de que no se llen
       {
             nombreColumna tipoDeValor NOT NULL DEFAULT valorPredeterminado; 
       }
+
+***
 
 # Ejemplo de SQL.
