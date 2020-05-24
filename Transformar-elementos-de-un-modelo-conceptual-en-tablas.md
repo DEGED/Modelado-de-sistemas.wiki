@@ -7,3 +7,7 @@ Una pizzería vende pizzas de diferentes estilos, tiene empleados, recibe ordene
 * Cada atributo representará una columna en la tabla, la primer fila se reserva para el nombre de la tabla, la segunda fila para los atributos, y a partir de allí se escriben las entradas de las tablas. A continuación se muestan las tablas empleado, orden, pizza con algunas entradas.
 
 
+![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/pizzeria-modeloConceptual.png)
+
+![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/pizzeria-modeloConceptual.png)
+
