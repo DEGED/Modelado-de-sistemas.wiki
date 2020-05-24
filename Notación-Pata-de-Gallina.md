@@ -28,5 +28,3 @@ Las caracteristicas de las relaciones son las siguientes:
 Una llave primaria es una llave que sirve para identificar tuplas unicas en una relación. La llave primaria para el ejemplo anterior en pizzeria es el Nit: A123. 
 ### LLaves foráneas
 Una llave foránea es una llave primaria de una entidad dentro de otra entidad como atributo en una relación.
-### Campos
-### Restricciones
