@@ -3,3 +3,7 @@ Una pizzería vende pizzas de diferentes estilos, tiene empleados, recibe ordene
 
 ![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/pizzeria-modeloConceptual.png)
 
+* Como paso incial se recomienda iniciar con las entidades que no tengan llaves foraneas, en otras palabras no dependen de otras entidades, este es el caso de empleado, orden y pizza.
+1.  Cada atributo representará una columna en la tabla, la primer fila se reserva para el nombre de la tabla, la segunda fila para los atributos, y a partir de allí se escriben las entradas de las tablas. A continuación se muestan las tablas empleado, orden, pizza con algunas entradas.
+
+
