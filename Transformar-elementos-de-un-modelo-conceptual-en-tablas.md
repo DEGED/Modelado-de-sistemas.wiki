@@ -12,10 +12,6 @@ Una pizzería vende pizzas de diferentes estilos, tiene empleados, recibe ordene
 
 ![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/pizzeriaEmpleado-conceptualTablas.png)
 
-2. Una vez realizadas las tablas, se puede proceder a 
-
-
-
-Se utilizará datamodeler como lenguaje de modelado para representar las tablas anteriormente explicadas.
+2. Una vez realizadas las tablas, se puede proceder a representar las tablas como un diagrama, en este caso se usa la notación pata de gallina y se utilizará datamodeler como lenguaje de modelado.
 
 ![Modelo](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/pizzeria-modeloConceptual.png)
