@@ -186,3 +186,56 @@ Esta restriccion establece un valor **predeterminado** en caso de que no se llen
 ***
 
 # Ejemplo de SQL.
+Como ejemplo vamos a implementar en lenguaje de SQL el ejemplo de la pizzeria expuesto en la introducción.
+
+      CREATE TABLE Pizzeria
+      {
+            Nit int,
+            Encargado text,
+            Ubicacion text NOT NULL,
+            metodoDeContacto numeric,
+            PRIMARY KEY(Nit),
+      }
+
+      CREATE TABLE Pizza
+      {
+            Estilo text UNIQUE,
+            Tamanio text NOT NULL,
+            Precio salary CHECK(salary>0)
+
+      }
+
+      CREATE TABLE Orden
+      {
+            direccionDestino text NOT NULL,
+            costo money CHECK(costo>0),
+            contenido text,
+            //Esta linea permite que el campo tenga la fecha aun si el campo no es llenado.
+            fechaOrden DATE NOT NULL DEFAULT GETDATE()
+            
+      }
+      //Ya que definimos la estructura basica, podemos proceder a hacer los inserts
+
+      INSERT INTO Pizzeria (Nit,Encargado,Ubicacion,metodoDeContacto,NumeroOrden) VALUES (A123,"telefono","jairo","Agua     
+      Blanca");
+
+      INSERT INTO Pizza (Estilo,tamanio,precio) VALUES ("Hawaiana","familiar",10000);
+      INSERT INTO Pizza (Estilo,tamanio,precio) VALUES ("Peperoni","Mediana",7000);
+      INSERT INTO Pizza (Estilo,tamanio,precio) VALUES ("jamon","Sencilla",5000);
+
+      INSERT INTO Orden (direccionDestino,contenido,fechaOrden,costo) VALUES ("Av siempre viva","pizza 
+      hawaiana",10/05/2020,10000);
+      INSERT INTO Orden (direccionDestino,contenido,fechaOrden,costo) VALUES ("villacolombia","pizza 
+      peperoni",11/05/2020,7000);
+
+
+
+
+
+
+
+
+
+
+
+      
