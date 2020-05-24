@@ -188,6 +188,8 @@ Esta restriccion establece un valor **predeterminado** en caso de que no se llen
 # Ejemplo de SQL.
 Como ejemplo vamos a implementar en lenguaje de SQL el ejemplo de la pizzeria expuesto en la introducción.
 
+![pizzaGit](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/PizzaGit.png)
+
       CREATE TABLE Pizzeria
       {
             Nit int,
@@ -228,7 +230,9 @@ Como ejemplo vamos a implementar en lenguaje de SQL el ejemplo de la pizzeria ex
       INSERT INTO Orden (direccionDestino,contenido,fechaOrden,costo) VALUES ("villacolombia","pizza 
       peperoni",11/05/2020,7000);
 
+De esta manera se verian  las tablas.
 
+![tablaPizzaGit](https://github.com/DEGED/Modelado-de-sistemas/blob/master/images/tablasPizzeriaGit.png)
 
 
 
